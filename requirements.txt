@@ -1,0 +1,8 @@
+numpy
+opencv-python>=4.4
+scikit-learn
+matplotlib
+pillow
+torch
+torchvision
+timm
