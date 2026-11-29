@@ -1,0 +1,5 @@
+resnet50.a1_in1k                        accuracy: 0.9500 ± 0.0236  precision: 0.9538 ± 0.0214  recall: 0.9505 ± 0.0231  f1: 0.9500 ± 0.0236
+densenet121.tv_in1k                     accuracy: 0.9311 ± 0.0291  precision: 0.9347 ± 0.0270  recall: 0.9309 ± 0.0289  f1: 0.9308 ± 0.0291
+efficientnet_b0.ra_in1k                 accuracy: 0.9467 ± 0.0252  precision: 0.9494 ± 0.0228  recall: 0.9474 ± 0.0253  f1: 0.9466 ± 0.0254
+convnext_tiny.fb_in1k                   accuracy: 0.9567 ± 0.0191  precision: 0.9590 ± 0.0180  recall: 0.9576 ± 0.0186  f1: 0.9570 ± 0.0190
+vit_base_patch16_224.augreg_in21k       accuracy: 0.9822 ± 0.0166  precision: 0.9832 ± 0.0157  recall: 0.9826 ± 0.0162  f1: 0.9823 ± 0.0166
